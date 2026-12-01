@@ -1,7 +1,0 @@
-node_modules
-.next
-.env
-*.tsbuildinfo
-next-env.d.ts
-storage
-.env*.local
